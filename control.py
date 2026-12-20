@@ -1,3 +1,6 @@
 # EXAMPLE GITHUB USING 
 
 HI I AM USING GITHUB FOR THE FIRST TIME 
+
+incresing commit count
+
